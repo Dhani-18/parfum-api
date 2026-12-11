@@ -1,0 +1,17 @@
+{
+  "id": 14,
+  "nama": "Saff & Co. S.O.T.B",
+  "brand": "Saff & Co.",
+  "kategori_aroma": "Floral",
+  "konsentrasi": "Extrait",
+  "gender": "Unisex",
+  "ukuran_ml": 30,
+  "harga_contoh_rupiah": 189000,
+  "stok": 30,
+  "rating_contoh": 4.5,
+  "top_notes": "bergamot",
+  "middle_notes": "melati, tuberose",
+  "base_notes": "musk, amber",
+  "deskripsi": "Brand lokal, floral lembut dalam botol travel-size.",
+  "foto": "https://images.unsplash.com/photo-1619994403073-2cec844b8e63?w=800&q=80&auto=format&fit=crop"
+}

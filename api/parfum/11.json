@@ -1,0 +1,17 @@
+{
+  "id": 11,
+  "nama": "Good Girl",
+  "brand": "Carolina Herrera",
+  "kategori_aroma": "Oriental",
+  "konsentrasi": "EDP",
+  "gender": "Wanita",
+  "ukuran_ml": 80,
+  "harga_contoh_rupiah": 2200000,
+  "stok": 13,
+  "rating_contoh": 4.6,
+  "top_notes": "almond, kopi, bergamot",
+  "middle_notes": "tuberose, melati, orris",
+  "base_notes": "tonka bean, kakao, vanilla",
+  "deskripsi": "Manis floral yang glamor untuk acara malam.",
+  "foto": "https://images.unsplash.com/photo-1608528577891-eb055944f2e7?w=800&q=80&auto=format&fit=crop"
+}

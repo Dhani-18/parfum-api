@@ -1,0 +1,17 @@
+{
+  "id": 4,
+  "nama": "Bleu de Chanel",
+  "brand": "Chanel",
+  "kategori_aroma": "Woody",
+  "konsentrasi": "EDP",
+  "gender": "Pria",
+  "ukuran_ml": 100,
+  "harga_contoh_rupiah": 2600000,
+  "stok": 10,
+  "rating_contoh": 4.8,
+  "top_notes": "jeruk, mint, pink pepper",
+  "middle_notes": "jahe, melati",
+  "base_notes": "sandalwood, cedar, incense",
+  "deskripsi": "Elegan dan bersih, aman untuk kantor dan acara resmi.",
+  "foto": "https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=800&q=80&auto=format&fit=crop"
+}

@@ -1,0 +1,17 @@
+{
+  "id": 7,
+  "nama": "Aventus",
+  "brand": "Creed",
+  "kategori_aroma": "Fruity",
+  "konsentrasi": "EDP",
+  "gender": "Pria",
+  "ukuran_ml": 100,
+  "harga_contoh_rupiah": 5500000,
+  "stok": 5,
+  "rating_contoh": 4.9,
+  "top_notes": "nanas, bergamot, blackcurrant, apel",
+  "middle_notes": "birch, patchouli, melati",
+  "base_notes": "musk, oakmoss, vanilla",
+  "deskripsi": "Buah nanas smoky yang ikonik dan berkarakter kuat.",
+  "foto": "https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=800&q=80&auto=format&fit=crop"
+}

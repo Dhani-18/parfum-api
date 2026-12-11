@@ -1,0 +1,17 @@
+{
+  "id": 22,
+  "nama": "Eros",
+  "brand": "Versace",
+  "kategori_aroma": "Aromatic",
+  "konsentrasi": "EDT",
+  "gender": "Pria",
+  "ukuran_ml": 100,
+  "harga_contoh_rupiah": 1350000,
+  "stok": 14,
+  "rating_contoh": 4.7,
+  "top_notes": "Mint, green apple, lemon",
+  "middle_notes": "Tonka bean, geranium",
+  "base_notes": "Vanilla, cedarwood, vetiver",
+  "deskripsi": "Segar mint dan apel dengan dasar vanilla yang menggoda untuk malam hari.",
+  "foto": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80&auto=format&fit=crop"
+}

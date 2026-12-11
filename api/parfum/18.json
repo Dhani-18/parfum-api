@@ -1,0 +1,17 @@
+{
+  "id": 18,
+  "nama": "Revered Oud",
+  "brand": "Kahf",
+  "kategori_aroma": "Oriental",
+  "konsentrasi": "EDT",
+  "gender": "Pria",
+  "ukuran_ml": 35,
+  "harga_contoh_rupiah": 99000,
+  "stok": 30,
+  "rating_contoh": 4.6,
+  "top_notes": "Saffron, bergamot",
+  "middle_notes": "Rose, oud",
+  "base_notes": "Amber, musk",
+  "deskripsi": "Oud hangat dan maskulin dengan kesan mewah untuk malam hari.",
+  "foto": "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=800&q=80&auto=format&fit=crop"
+}

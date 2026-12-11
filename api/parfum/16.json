@@ -1,0 +1,17 @@
+{
+  "id": 16,
+  "nama": "Aphrodite",
+  "brand": "Mykonos",
+  "kategori_aroma": "Floral",
+  "konsentrasi": "Extrait de Parfum",
+  "gender": "Wanita",
+  "ukuran_ml": 50,
+  "harga_contoh_rupiah": 189000,
+  "stok": 25,
+  "rating_contoh": 4.6,
+  "top_notes": "Jasmine, bergamot",
+  "middle_notes": "Tuberose, orange blossom",
+  "base_notes": "Vanilla, musk",
+  "deskripsi": "Floral putih yang lembut dan feminin dengan sentuhan manis di akhir.",
+  "foto": "https://images.unsplash.com/photo-1615529182904-14819c35db37?w=800&q=80&auto=format&fit=crop"
+}

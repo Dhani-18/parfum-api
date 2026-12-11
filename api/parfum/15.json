@@ -1,0 +1,17 @@
+{
+  "id": 15,
+  "nama": "Farhampton",
+  "brand": "HMNS",
+  "kategori_aroma": "Woody",
+  "konsentrasi": "EDP",
+  "gender": "Unisex",
+  "ukuran_ml": 100,
+  "harga_contoh_rupiah": 325000,
+  "stok": 18,
+  "rating_contoh": 4.7,
+  "top_notes": "Bergamot, sage",
+  "middle_notes": "Lavender, iris",
+  "base_notes": "Cedarwood, musk",
+  "deskripsi": "Aroma woody segar yang bersih dan elegan, cocok untuk aktivitas harian dan suasana formal.",
+  "foto": "https://images.unsplash.com/photo-1599305090598-fe179d501227?w=800&q=80&auto=format&fit=crop"
+}

@@ -1,0 +1,17 @@
+{
+  "id": 6,
+  "nama": "Libre",
+  "brand": "Yves Saint Laurent",
+  "kategori_aroma": "Floral",
+  "konsentrasi": "EDP",
+  "gender": "Wanita",
+  "ukuran_ml": 90,
+  "harga_contoh_rupiah": 2350000,
+  "stok": 11,
+  "rating_contoh": 4.6,
+  "top_notes": "lavender, mandarin, blackcurrant",
+  "middle_notes": "lavender, orange blossom, melati",
+  "base_notes": "vanilla, musk, cedar",
+  "deskripsi": "Floral segar dengan sentuhan vanilla yang hangat.",
+  "foto": "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=800&q=80&auto=format&fit=crop"
+}

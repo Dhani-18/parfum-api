@@ -1,0 +1,17 @@
+{
+  "id": 12,
+  "nama": "Erba Pura",
+  "brand": "Xerjoff",
+  "kategori_aroma": "Fruity",
+  "konsentrasi": "EDP",
+  "gender": "Unisex",
+  "ukuran_ml": 100,
+  "harga_contoh_rupiah": 3800000,
+  "stok": 6,
+  "rating_contoh": 4.7,
+  "top_notes": "jeruk Sisilia, bergamot, lemon",
+  "middle_notes": "buah-buahan",
+  "base_notes": "musk putih, amber, vanilla",
+  "deskripsi": "Buah manis segar yang awet dan mudah disukai.",
+  "foto": "https://images.unsplash.com/photo-1616949755610-8c9bbc08f138?w=800&q=80&auto=format&fit=crop"
+}

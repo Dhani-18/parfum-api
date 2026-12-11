@@ -1,0 +1,17 @@
+{
+  "id": 20,
+  "nama": "English Pear & Freesia",
+  "brand": "Jo Malone London",
+  "kategori_aroma": "Fruity",
+  "konsentrasi": "Cologne",
+  "gender": "Wanita",
+  "ukuran_ml": 100,
+  "harga_contoh_rupiah": 2350000,
+  "stok": 9,
+  "rating_contoh": 4.7,
+  "top_notes": "Pear, melon",
+  "middle_notes": "Freesia, rose",
+  "base_notes": "Patchouli, musk",
+  "deskripsi": "Pir segar dan freesia yang anggun, ringan untuk siang hari.",
+  "foto": "https://images.unsplash.com/photo-1622618991746-fe6004db3a47?w=800&q=80&auto=format&fit=crop"
+}

@@ -1,0 +1,17 @@
+{
+  "id": 17,
+  "nama": "Dreamy",
+  "brand": "Scarlett",
+  "kategori_aroma": "Fruity",
+  "konsentrasi": "EDP",
+  "gender": "Wanita",
+  "ukuran_ml": 30,
+  "harga_contoh_rupiah": 75000,
+  "stok": 40,
+  "rating_contoh": 4.5,
+  "top_notes": "Pear, bergamot",
+  "middle_notes": "Jasmine, freesia",
+  "base_notes": "Musk, amber",
+  "deskripsi": "Fruity floral ringan yang ceria, pas untuk pemakaian siang hari.",
+  "foto": "https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=800&q=80&auto=format&fit=crop"
+}

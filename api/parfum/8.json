@@ -1,0 +1,17 @@
+{
+  "id": 8,
+  "nama": "Baccarat Rouge 540",
+  "brand": "Maison Francis Kurkdjian",
+  "kategori_aroma": "Oriental",
+  "konsentrasi": "EDP",
+  "gender": "Unisex",
+  "ukuran_ml": 70,
+  "harga_contoh_rupiah": 5800000,
+  "stok": 4,
+  "rating_contoh": 4.8,
+  "top_notes": "saffron, melati",
+  "middle_notes": "amberwood, ambergris",
+  "base_notes": "cedar, fir resin",
+  "deskripsi": "Manis amber yang mewah dengan sillage sangat kuat.",
+  "foto": "https://images.unsplash.com/photo-1610461888750-10bfc601b874?w=800&q=80&auto=format&fit=crop"
+}

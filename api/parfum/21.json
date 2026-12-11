@@ -1,0 +1,17 @@
+{
+  "id": 21,
+  "nama": "La Vie Est Belle",
+  "brand": "Lancôme",
+  "kategori_aroma": "Gourmand",
+  "konsentrasi": "EDP",
+  "gender": "Wanita",
+  "ukuran_ml": 75,
+  "harga_contoh_rupiah": 1950000,
+  "stok": 11,
+  "rating_contoh": 4.8,
+  "top_notes": "Blackcurrant, pear",
+  "middle_notes": "Iris, jasmine, orange blossom",
+  "base_notes": "Praline, vanilla, patchouli",
+  "deskripsi": "Manis praline dan vanilla yang hangat, feminin dan tahan lama.",
+  "foto": "https://images.unsplash.com/photo-1600612253971-422e7f7faeb6?w=800&q=80&auto=format&fit=crop"
+}

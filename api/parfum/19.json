@@ -1,0 +1,17 @@
+{
+  "id": 19,
+  "nama": "Santal 33",
+  "brand": "Le Labo",
+  "kategori_aroma": "Woody",
+  "konsentrasi": "EDP",
+  "gender": "Unisex",
+  "ukuran_ml": 100,
+  "harga_contoh_rupiah": 4200000,
+  "stok": 6,
+  "rating_contoh": 4.8,
+  "top_notes": "Cardamom, violet",
+  "middle_notes": "Iris, ambrox",
+  "base_notes": "Sandalwood, cedarwood, leather",
+  "deskripsi": "Sandalwood ikonik yang kering, creamy, dan sangat khas.",
+  "foto": "https://images.unsplash.com/photo-1615397349754-cfa2066a298e?w=800&q=80&auto=format&fit=crop"
+}

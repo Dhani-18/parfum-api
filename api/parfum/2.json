@@ -1,0 +1,17 @@
+{
+  "id": 2,
+  "nama": "Vanilla 28",
+  "brand": "Kayali",
+  "kategori_aroma": "Gourmand",
+  "konsentrasi": "EDP",
+  "gender": "Wanita",
+  "ukuran_ml": 50,
+  "harga_contoh_rupiah": 2100000,
+  "stok": 12,
+  "rating_contoh": 4.7,
+  "top_notes": "vanilla orchid, melati",
+  "middle_notes": "brown sugar, tonka bean",
+  "base_notes": "amber, musk",
+  "deskripsi": "Manis creamy seperti dessert, favorit untuk pemakaian harian.",
+  "foto": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=800&q=80&auto=format&fit=crop"
+}

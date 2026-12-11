@@ -1,0 +1,17 @@
+{
+  "id": 1,
+  "nama": "Tobacco Vanille",
+  "brand": "Tom Ford",
+  "kategori_aroma": "Oriental",
+  "konsentrasi": "EDP",
+  "gender": "Unisex",
+  "ukuran_ml": 50,
+  "harga_contoh_rupiah": 4200000,
+  "stok": 8,
+  "rating_contoh": 4.8,
+  "top_notes": "daun tembakau, rempah",
+  "middle_notes": "vanilla, kakao",
+  "base_notes": "kayu, buah kering",
+  "deskripsi": "Hangat dan mewah, cocok untuk malam hari dan acara formal.",
+  "foto": "https://images.unsplash.com/photo-1541643600914-78b084683601?w=800&q=80&auto=format&fit=crop"
+}
